@@ -1,0 +1,36 @@
+{
+  "name": "@mercuryworkshop/rhodiumPX-utils",
+  "version": "0.0.3",
+  "description": "Utilities for rhodiumPX proxy integrations",
+  "type": "module",
+  "license": "AGPL-3.0-only",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MercuryWorkshop/rhodiumPX.git",
+    "directory": "packages/utils"
+  },
+  "types": "./dist/types/typesEntry.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/types/typesEntry.d.ts",
+      "import": "./dist/rhodiumPX-utils.mjs",
+      "default": "./dist/rhodiumPX-utils.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "peerDependencies": {
+    "@mercuryworkshop/rhodiumPX": "*",
+    "@mercuryworkshop/rhodiumPX-controller": "*"
+  },
+  "devDependencies": {
+    "@types/serviceworker": "^0.0.197",
+    "@mercuryworkshop/rhodiumPX": "2.0.67-alpha.1",
+    "@mercuryworkshop/rhodiumPX-controller": "0.0.13"
+  },
+  "scripts": {
+    "build": "cd ../.. && rspack build --mode production",
+    "pub": "pnpm publish --no-git-checks --access public"
+  }
+}
